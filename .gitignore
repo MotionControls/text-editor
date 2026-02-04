@@ -1,0 +1,9 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+*.ttf
+*.png
+*.import
+/animalese/
+/drums/

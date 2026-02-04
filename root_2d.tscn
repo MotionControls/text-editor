@@ -1,0 +1,425 @@
+[gd_scene load_steps=3 format=3 uid="uid://joqfghea6m4e"]
+
+[ext_resource type="Script" uid="uid://bf113qea7j8ur" path="res://TextDisplay.cs" id="1_n53nd"]
+[ext_resource type="Script" uid="uid://c4jv2fuaitcon" path="res://AudioHandler.cs" id="2_y3j0e"]
+
+[node name="ROOT2D" type="Node2D" node_paths=PackedStringArray("text", "textEdit", "indexSelector", "lengthSelector", "positionXSelector", "positionYSelector", "typeButton", "speedSelector", "speedIndexSelector", "speedCharacterSelector", "portraitPosXSelector", "portraitPosYSelector", "portraitRectXSelector", "portraitRectYSelector", "portraitRectWSelector", "portraitRectHSelector", "portraitScaleSelector", "portraitFileButton", "sfxFileButton", "sfxClearButton", "sfxVolumeSelector", "sfxPitchSelector", "fontFileButton", "fontSizeSelector", "fontClearButton", "saveButton")]
+script = ExtResource("1_n53nd")
+text = NodePath("TextDisplay")
+textEdit = NodePath("TextEdit")
+indexSelector = NodePath("IndexSelector")
+lengthSelector = NodePath("LengthSelector")
+positionXSelector = NodePath("PositionXSelector")
+positionYSelector = NodePath("PositionYSelector")
+typeButton = NodePath("TypeButton")
+speedSelector = NodePath("SpeedSelector")
+speedIndexSelector = NodePath("SpeedIndexSelector")
+speedCharacterSelector = NodePath("SpeedCharSelector")
+portraitPosXSelector = NodePath("PortraitPositionXSelector")
+portraitPosYSelector = NodePath("PortraitPositionYSelector")
+portraitRectXSelector = NodePath("PortraitRectXSelector")
+portraitRectYSelector = NodePath("PortraitRectYSelector")
+portraitRectWSelector = NodePath("PortraitRectWSelector")
+portraitRectHSelector = NodePath("PortraitRectHSelector")
+portraitScaleSelector = NodePath("PortraitScaleSelector")
+portraitFileButton = NodePath("PortraitFileButton")
+sfxFileButton = NodePath("SFXButton")
+sfxClearButton = NodePath("SFXClearButton")
+sfxVolumeSelector = NodePath("VolumeSelector")
+sfxPitchSelector = NodePath("PitchSelector")
+fontFileButton = NodePath("FontFileButton")
+fontSizeSelector = NodePath("FontSizeSelector")
+fontClearButton = NodePath("FontClearButton")
+saveButton = NodePath("SaveButton")
+
+[node name="TextEdit" type="TextEdit" parent="."]
+offset_right = 1152.0
+offset_bottom = 187.0
+placeholder_text = "Text goes here."
+
+[node name="IndexLabel" type="Label" parent="."]
+offset_left = 108.0
+offset_top = 187.0
+offset_right = 189.0
+offset_bottom = 210.0
+text = "Index"
+
+[node name="SpeedIndexLabel" type="Label" parent="."]
+offset_left = 296.0
+offset_top = 187.0
+offset_right = 377.0
+offset_bottom = 210.0
+text = "Index"
+
+[node name="SpeedCharLabel" type="Label" parent="."]
+offset_left = 296.0
+offset_top = 295.0
+offset_right = 377.0
+offset_bottom = 318.0
+text = "Character"
+
+[node name="PortraitRectLabel" type="Label" parent="."]
+offset_left = 409.0
+offset_top = 295.0
+offset_right = 497.0
+offset_bottom = 318.0
+text = "Frame Rect"
+
+[node name="LengthLabel" type="Label" parent="."]
+offset_left = 108.0
+offset_top = 242.0
+offset_right = 199.0
+offset_bottom = 265.0
+text = "Length"
+
+[node name="TypeSpeedLabel" type="Label" parent="."]
+offset_left = 296.0
+offset_top = 241.0
+offset_right = 387.0
+offset_bottom = 264.0
+text = "Type Speed"
+
+[node name="PortraitScaleLabel" type="Label" parent="."]
+offset_left = 409.0
+offset_top = 351.0
+offset_right = 500.0
+offset_bottom = 374.0
+text = "Scale"
+
+[node name="PortraitPositionLabel" type="Label" parent="."]
+offset_left = 409.0
+offset_top = 241.0
+offset_right = 500.0
+offset_bottom = 264.0
+text = "Position"
+
+[node name="PositionXLabel" type="Label" parent="."]
+offset_left = 107.0
+offset_top = 296.0
+offset_right = 198.0
+offset_bottom = 319.0
+text = "Position"
+
+[node name="TypeLabel" type="Label" parent="."]
+offset_top = 187.0
+offset_right = 93.0
+offset_bottom = 210.0
+text = "Start Typing"
+
+[node name="SaveLabel" type="Label" parent="."]
+offset_left = 1111.0
+offset_top = 187.0
+offset_right = 1204.0
+offset_bottom = 210.0
+text = "Save"
+
+[node name="FileLabel" type="Label" parent="."]
+offset_left = 409.0
+offset_top = 187.0
+offset_right = 502.0
+offset_bottom = 210.0
+text = "Portrait File"
+
+[node name="SFXLabel" type="Label" parent="."]
+offset_left = 892.0
+offset_top = 187.0
+offset_right = 1014.0
+offset_bottom = 210.0
+text = "SFX File / Folder"
+
+[node name="VolumeLabel" type="Label" parent="."]
+offset_left = 892.0
+offset_top = 296.0
+offset_right = 1014.0
+offset_bottom = 319.0
+text = "Volume Offset"
+
+[node name="FontSizeLabel" type="Label" parent="."]
+offset_left = 770.0
+offset_top = 242.0
+offset_right = 892.0
+offset_bottom = 265.0
+text = "Size"
+
+[node name="FontFileLabel" type="Label" parent="."]
+offset_left = 770.0
+offset_top = 187.0
+offset_right = 892.0
+offset_bottom = 210.0
+text = "Font File"
+
+[node name="SFXClearLabel" type="Label" parent="."]
+offset_left = 892.0
+offset_top = 242.0
+offset_right = 1014.0
+offset_bottom = 265.0
+text = "Clear"
+
+[node name="PitchLabel" type="Label" parent="."]
+offset_left = 892.0
+offset_top = 350.0
+offset_right = 1014.0
+offset_bottom = 373.0
+text = "Pitch Variation"
+
+[node name="FontClearLabel" type="Label" parent="."]
+offset_left = 770.0
+offset_top = 296.0
+offset_right = 892.0
+offset_bottom = 319.0
+text = "Clear"
+
+[node name="IndexSelector" type="SpinBox" parent="."]
+offset_left = 108.0
+offset_top = 210.0
+offset_right = 194.5625
+offset_bottom = 241.0
+max_value = 0.0
+rounded = true
+update_on_text_changed = true
+
+[node name="SpeedIndexSelector" type="SpinBox" parent="."]
+offset_left = 296.0
+offset_top = 209.0
+offset_right = 382.5625
+offset_bottom = 240.0
+max_value = 0.0
+rounded = true
+allow_greater = true
+update_on_text_changed = true
+
+[node name="SpeedCharSelector" type="SpinBox" parent="."]
+offset_left = 296.0
+offset_top = 318.0
+offset_right = 382.5625
+offset_bottom = 349.0
+max_value = 0.0
+rounded = true
+update_on_text_changed = true
+
+[node name="PortraitRectXSelector" type="SpinBox" parent="."]
+offset_left = 409.0
+offset_top = 319.0
+offset_right = 495.5625
+offset_bottom = 350.0
+max_value = 0.0
+rounded = true
+allow_greater = true
+update_on_text_changed = true
+prefix = "x"
+
+[node name="PortraitRectYSelector" type="SpinBox" parent="."]
+offset_left = 496.0
+offset_top = 319.0
+offset_right = 582.5625
+offset_bottom = 350.0
+max_value = 0.0
+rounded = true
+allow_greater = true
+update_on_text_changed = true
+prefix = "y"
+
+[node name="PortraitRectWSelector" type="SpinBox" parent="."]
+offset_left = 583.0
+offset_top = 319.0
+offset_right = 669.5625
+offset_bottom = 350.0
+max_value = 0.0
+value = 32.0
+rounded = true
+allow_greater = true
+update_on_text_changed = true
+prefix = "w"
+
+[node name="PortraitRectHSelector" type="SpinBox" parent="."]
+offset_left = 670.0
+offset_top = 319.0
+offset_right = 756.5625
+offset_bottom = 350.0
+max_value = 0.0
+value = 32.0
+rounded = true
+allow_greater = true
+update_on_text_changed = true
+prefix = "h"
+
+[node name="FontSizeSelector" type="SpinBox" parent="."]
+offset_left = 770.0
+offset_top = 264.0
+offset_right = 856.5625
+offset_bottom = 295.0
+max_value = 0.0
+rounded = true
+allow_greater = true
+update_on_text_changed = true
+
+[node name="LengthSelector" type="SpinBox" parent="."]
+offset_left = 108.0
+offset_top = 265.0
+offset_right = 194.5625
+offset_bottom = 296.0
+min_value = 1.0
+value = 1.0
+rounded = true
+allow_greater = true
+update_on_text_changed = true
+
+[node name="SpeedSelector" type="SpinBox" parent="."]
+offset_left = 296.0
+offset_top = 264.0
+offset_right = 387.0
+offset_bottom = 295.0
+max_value = 9999.0
+step = 0.001
+update_on_text_changed = true
+
+[node name="VolumeSelector" type="SpinBox" parent="."]
+offset_left = 892.0
+offset_top = 319.0
+offset_right = 983.0
+offset_bottom = 350.0
+max_value = 1.0
+step = 0.001
+allow_greater = true
+allow_lesser = true
+update_on_text_changed = true
+
+[node name="PitchSelector" type="SpinBox" parent="."]
+offset_left = 892.0
+offset_top = 373.0
+offset_right = 1004.0
+offset_bottom = 404.0
+max_value = 1.0
+step = 0.001
+allow_greater = true
+allow_lesser = true
+update_on_text_changed = true
+
+[node name="PortraitScaleSelector" type="SpinBox" parent="."]
+offset_left = 409.0
+offset_top = 374.0
+offset_right = 500.0
+offset_bottom = 405.0
+max_value = 9999.0
+step = 0.001
+value = 1.0
+allow_greater = true
+update_on_text_changed = true
+
+[node name="PortraitPositionXSelector" type="SpinBox" parent="."]
+offset_left = 409.0
+offset_top = 265.0
+offset_right = 495.5625
+offset_bottom = 296.0
+max_value = 9999.0
+step = 0.001
+allow_greater = true
+update_on_text_changed = true
+prefix = "x"
+
+[node name="PortraitPositionYSelector" type="SpinBox" parent="."]
+offset_left = 497.0
+offset_top = 264.0
+offset_right = 583.5625
+offset_bottom = 295.0
+max_value = 9999.0
+step = 0.001
+allow_greater = true
+update_on_text_changed = true
+prefix = "y"
+
+[node name="PositionXSelector" type="SpinBox" parent="."]
+offset_left = 107.0
+offset_top = 320.0
+offset_right = 193.5625
+offset_bottom = 351.0
+max_value = 9999.0
+step = 0.001
+allow_greater = true
+update_on_text_changed = true
+prefix = "x"
+
+[node name="PositionYSelector" type="SpinBox" parent="."]
+offset_left = 195.0
+offset_top = 319.0
+offset_right = 281.5625
+offset_bottom = 350.0
+max_value = 9999.0
+step = 0.001
+allow_greater = true
+update_on_text_changed = true
+prefix = "y"
+
+[node name="TypeButton" type="Button" parent="."]
+offset_top = 210.0
+offset_right = 93.0
+offset_bottom = 241.0
+text = "[=>]"
+
+[node name="SaveButton" type="Button" parent="."]
+offset_left = 1111.0
+offset_top = 210.0
+offset_right = 1148.0
+offset_bottom = 241.0
+text = "[S]"
+
+[node name="PortraitFileButton" type="Button" parent="."]
+offset_left = 409.0
+offset_top = 210.0
+offset_right = 496.0
+offset_bottom = 241.0
+text = "[O]"
+
+[node name="SFXButton" type="Button" parent="."]
+offset_left = 892.0
+offset_top = 209.0
+offset_right = 1014.0
+offset_bottom = 240.0
+text = "[O]"
+
+[node name="SFXClearButton" type="Button" parent="."]
+offset_left = 892.0
+offset_top = 264.0
+offset_right = 940.0
+offset_bottom = 295.0
+text = "[X]"
+
+[node name="FontClearButton" type="Button" parent="."]
+offset_left = 770.0
+offset_top = 318.0
+offset_right = 818.0
+offset_bottom = 349.0
+text = "[X]"
+
+[node name="FontFileButton" type="Button" parent="."]
+offset_left = 770.0
+offset_top = 209.0
+offset_right = 838.0
+offset_bottom = 240.0
+text = "[O]"
+
+[node name="TextDisplay" type="RichTextLabel" parent="."]
+offset_top = 461.0
+offset_right = 1152.0
+offset_bottom = 648.0
+bbcode_enabled = true
+scroll_active = false
+
+[node name="AUDIOHANDLER" type="Node" parent="." node_paths=PackedStringArray("sfxPlayers")]
+script = ExtResource("2_y3j0e")
+sfxPlayers = [NodePath("TSPLAYER1"), NodePath("TSPLAYER2"), NodePath("TSPLAYER3"), NodePath("TSPLAYER4"), NodePath("TSPLAYER5")]
+
+[node name="TSPLAYER1" type="AudioStreamPlayer" parent="AUDIOHANDLER"]
+bus = &"TSFX"
+
+[node name="TSPLAYER2" type="AudioStreamPlayer" parent="AUDIOHANDLER"]
+bus = &"TSFX"
+
+[node name="TSPLAYER3" type="AudioStreamPlayer" parent="AUDIOHANDLER"]
+bus = &"TSFX"
+
+[node name="TSPLAYER4" type="AudioStreamPlayer" parent="AUDIOHANDLER"]
+bus = &"TSFX"
+
+[node name="TSPLAYER5" type="AudioStreamPlayer" parent="AUDIOHANDLER"]
+bus = &"TSFX"
